@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# 运行时文件
+*.log
+config.ini
+
+# 打包产物（通过 GitHub Releases 发布，不提交到仓库）
+release/

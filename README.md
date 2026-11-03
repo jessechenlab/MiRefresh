@@ -51,6 +51,7 @@ MiRefresh 的核心是**按电源状态**在 60Hz 与 120Hz 之间切换，与 W
 MiRefresh: DC 60Hz        ← 当前状态
 ──────────────
 立即按当前电源重新应用
+检查更新
 手动切换到 120Hz
 手动切换到 60Hz
 ──────────────
@@ -61,7 +62,7 @@ MiRefresh: DC 60Hz        ← 当前状态
 
 **方式一：直接运行（推荐）**
 
-从 [Releases](https://github.com/) 页面下载 `MiRefresh.exe`，双击即可运行，程序会在右下角托盘显示图标。
+从 [Releases](https://github.com/jessechenlab/MiRefresh/releases/tag/v1.1.0) 页面下载 `MiRefresh.exe`，双击即可运行，程序会在右下角托盘显示图标。
 
 **方式二：安装并设置开机自启**
 
@@ -139,4 +140,5 @@ MiRefresh/
 
 ## 免责声明
 
-本工具仅通过系统标准 API（`ChangeDisplaySettingsEx`）切换刷新率，不修改系统文件、不联网、不上传任何数据。请按设备实际情况使用。
+本工具通过系统标准 API（`ChangeDisplaySettingsEx`）切换刷新率，不修改系统文件。启动时及手动选择「检查更新」时，会联网访问 GitHub API 查询最新发布版本；该更新检查请求不包含用户文件内容。请按设备实际情况使用。
+
